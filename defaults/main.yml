@@ -4,6 +4,11 @@ munin_node_bind_port: "4949"
 
 munin_node_host_name: ''
 
+# Seconds allowed for each plugin and for the whole transaction. Empty keeps
+# munin-node's own defaults.
+munin_node_timeout: ''
+munin_node_global_timeout: ''
+
 # Munin requires IPs be added as regular expressions.
 munin_node_allowed_ips:
   - '^127\.0\.0\.1$'
