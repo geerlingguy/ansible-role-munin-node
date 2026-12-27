@@ -21,6 +21,11 @@ The host and port to which munin-node will bind. Common host options are `127.0.
 
 Set this explicitly if the munin master doesn't report the correct hostname when telnetting in to munin-node. In most cases, the default should work fine.
 
+    munin_node_timeout: ''
+    munin_node_global_timeout: ''
+
+The time allowed, in seconds, for each plugin (`timeout`) and for the whole transaction with the master (`global_timeout`). Raise them if slow plugins leave gaps in their graphs. When empty, munin-node uses its own defaults.
+
     munin_node_allowed_ips:
       - '^127\.0\.0\.1$'
       - '^::1$'
